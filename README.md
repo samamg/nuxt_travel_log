@@ -6,7 +6,7 @@ Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduct
 
 Make sure to install dependencies:
 
-```bash
+````bash
 # npm
 
 # pnpm
@@ -35,7 +35,7 @@ pnpm dev
 
 # bun
 # bun run dev
-```
+````
 
 ## Production
 
